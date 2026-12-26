@@ -1,9 +1,11 @@
 # OBELiX error-floor audit (MARD-01)
 
+> **[Source release v1.0.1](https://github.com/SHIN09-git/obelix-error-floor-audit/releases/tag/v1.0.1) · Licensing only.** [MITNC-1.1](LICENSE) applies to the [listed original contributions](LICENSING.md). Earlier grants and research results are unchanged.
+
 [中文说明](README.md) · [Manuscript PDF](output/pdf/obelix_error_floor_audit.pdf) · [Source](reports/round11/MANUSCRIPT.md)
 
 **JIN HANZHE** — Independent Researcher, Chongqing, China  
-Release **1.0.0**, 22 October 2026; scientific analysis dated 11 October 2026.
+Research release **1.0.0**, 22 October 2026; scientific analysis dated 11 October 2026.
 
 [GitHub repository](https://github.com/SHIN09-git/obelix-error-floor-audit) · [v1.0.0 release and downloads](https://github.com/SHIN09-git/obelix-error-floor-audit/releases/tag/v1.0.0) · [Reproduction workflow](https://github.com/SHIN09-git/obelix-error-floor-audit/actions/workflows/reproduce.yml)
 
@@ -40,7 +42,7 @@ The output directory must be new. See [reproduction details](REPRODUCIBILITY.md)
 
 Inputs are pinned to [NRC-Mila/OBELiX commit 4eaac889809dd489e3bae468c45d5c0e02b9147a](https://github.com/NRC-Mila/OBELiX/tree/4eaac889809dd489e3bae468c45d5c0e02b9147a). [Third-party notices](THIRD_PARTY_NOTICES.md) preserve source paths, attribution and exclusions.
 
-Original code: [MIT](LICENSE). Original prose and audit records: [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Upstream snapshots retain their own CC BY 4.0 terms. See [file-level scope](LICENSING.md). The audit does not imply endorsement by the OBELiX authors.
+[MITNC-1.1](LICENSE) covers the specified original code, Lean proofs and guides. Previous [MIT](LICENSE-MIT.txt) and [CC BY 4.0](LICENSE-CC-BY-4.0.txt) grants remain in place. The manuscript stays under CC BY 4.0. Upstream snapshots retain their own CC BY 4.0 terms. See [file-level scope](LICENSING.md). The audit does not imply endorsement by the OBELiX authors.
 
 Author/contact: **JIN HANZHE**, [jinhanzhe09@gmail.com](mailto:jinhanzhe09@gmail.com). AI-assisted source checking, analysis and drafting are disclosed in [AUTHORSHIP.md](AUTHORSHIP.md); no completed human scientific verification is claimed. Cite the manuscript using [CITATION.cff](CITATION.cff) and the versioned release URL. No DOI has been assigned to this release.
 

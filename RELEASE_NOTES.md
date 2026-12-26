@@ -1,3 +1,5 @@
+> **[Source release v1.0.1](https://github.com/SHIN09-git/obelix-error-floor-audit/releases/tag/v1.0.1) · Licensing only.** [MITNC-1.1](LICENSE) applies to the [listed original contributions](LICENSING.md). Earlier grants and research results are unchanged.
+
 # v1.0.0 — OBELiX error-floor audit
 
 Initial public release of MARD-01, by **JIN HANZHE**, on 22 October 2026.

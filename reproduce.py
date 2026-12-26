@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline numerical reproduction. Original code: MIT; see LICENSING.md."""
+"""Offline numerical reproduction. MITNC-1.1 for this edition. Prior MIT grants remain. See LICENSING.md."""
 from __future__ import annotations
 
 import argparse

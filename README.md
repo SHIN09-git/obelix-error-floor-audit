@@ -1,9 +1,11 @@
 # OBELiX 误差下限审计（MARD-01）
 
+> **[仓库版 v1.0.1](https://github.com/SHIN09-git/obelix-error-floor-audit/releases/tag/v1.0.1) · 仅变更许可**　[列明的自有原创部分](LICENSING.md)采用 [MITNC-1.1](LICENSE)。此前的授权和研究结果均不变。
+
 [English](README.en.md) · [英文论文 PDF](output/pdf/obelix_error_floor_audit.pdf) · [论文源文](reports/round11/MANUSCRIPT.md) · [中文证明](reports/round11/ANALYTICAL_NOTE.md)
 
 **JIN HANZHE** · Independent Researcher, Chongqing, China  
-公开版 **1.0.0** · 发布日期：2026-10-22 · 科学分析截止：2026-10-11
+原研究版 **1.0.0** · 发布日期：2026-10-22 · 科学分析截止：2026-10-11
 
 [GitHub 仓库](https://github.com/SHIN09-git/obelix-error-floor-audit) · [v1.0.0 发布与下载](https://github.com/SHIN09-git/obelix-error-floor-audit/releases/tag/v1.0.0) · [自动复现检查](https://github.com/SHIN09-git/obelix-error-floor-audit/actions/workflows/reproduce.yml)
 
@@ -84,5 +86,5 @@ python reproduce.py --output "../mard01-results"
 
 机器可读引用见 [CITATION.cff](CITATION.cff)。本版本尚无 DOI；可引用上述固定版本发布页，但不要将本研究写成已发表期刊论文。
 
-原创代码采用 [MIT](LICENSE)；原创正文、文档和分析记录采用 [CC BY 4.0](LICENSE-CC-BY-4.0.txt)。OBELiX 快照保留上游 CC BY 4.0 许可和署名。适用范围见 [LICENSING.md](LICENSING.md)。本研究不代表 OBELiX 原作者的背书。
+本版指定的自有代码、Lean 证明和导读采用 [MITNC-1.1](LICENSE)。旧版 [MIT](LICENSE-MIT.txt) 和 [CC BY 4.0](LICENSE-CC-BY-4.0.txt) 授权保留，已发布论文仍采用 CC BY 4.0。OBELiX 快照保留上游 CC BY 4.0 许可和署名。适用范围见 [LICENSING.md](LICENSING.md)。本研究不代表 OBELiX 原作者的背书。
 

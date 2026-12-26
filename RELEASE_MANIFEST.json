@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "release_version": "1.0.0",
-  "prepared_date": "2026-11-07",
-  "release_date": "2026-10-22",
+  "release_version": "1.0.1",
+  "prepared_date": "2026-12-27",
+  "release_date": "2026-12-27",
   "repository_url": "https://github.com/SHIN09-git/obelix-error-floor-audit",
   "hash_algorithm": "SHA-256",
   "scope": "Distributed files only; excludes this manifest, Git metadata and generated output. Integrity inventory, not a digital signature.",
@@ -34,18 +34,18 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 2205,
-      "sha256": "03b78dbb9747e6bdbcae7e3a01f0a9b51330b77748a8a98b3cc20038b653802e"
+      "bytes": 2422,
+      "sha256": "bc5b3ca1c0e62fdc353b678ac6f11ae64e0df1f310476bbd08e7bef2c0f2a8fa"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1567,
-      "sha256": "7377af1105f293d7f98f7024dbc505341d252e267c17453ea5eed522f87d50b4"
+      "bytes": 1633,
+      "sha256": "b897e567d297eac53c6a64cdf2798ff38de7178d799d734e8da151edca64c498"
     },
     {
       "path": "LICENSE",
-      "bytes": 1068,
-      "sha256": "a9d12b361e4fce7d0ee6a9f846e95eabba1c4945bab4c1d0e15bbbd98482240f"
+      "bytes": 7921,
+      "sha256": "e20bcc81a8e908702b3e1e138838c2970ac0864a295afc1eb4a15e4f57181fae"
     },
     {
       "path": "LICENSE-CC-BY-4.0.txt",
@@ -53,24 +53,29 @@
       "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
     },
     {
+      "path": "LICENSE-MIT.txt",
+      "bytes": 1068,
+      "sha256": "a9d12b361e4fce7d0ee6a9f846e95eabba1c4945bab4c1d0e15bbbd98482240f"
+    },
+    {
       "path": "LICENSING.md",
-      "bytes": 2732,
-      "sha256": "72691e8bfdf75aa1ac760bbf6596292012270d1dc01b472652695f8b80c69331"
+      "bytes": 5717,
+      "sha256": "f93d28c1254dfd9763385e316ed8c7300d5b24e339b03eb03d2bb9b1068e9957"
     },
     {
       "path": "README.en.md",
-      "bytes": 4501,
-      "sha256": "add6136cb913f5210e8fcc97ce15053ccc9ee2f87864273727f7bd87d4fbf668"
+      "bytes": 4883,
+      "sha256": "3557c861f857f85d1da197f7a36c6083adf2bff1a9ff5c2026d62b8a1310d87e"
     },
     {
       "path": "README.md",
-      "bytes": 6501,
-      "sha256": "a78e95e677cdb0d4b285c821a19d2ff78e6367515b2a4482877b1dc10ceebc9e"
+      "bytes": 6828,
+      "sha256": "5a9f0fbba00286ee7ed6ec24dc48817e9a7b38380be5b8b4fdff89c118c1b3d2"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "bytes": 1377,
-      "sha256": "999e187e66dac519af25a8e89f90b71d705feb6c9d8d3b1c3e6fa568977e4c4a"
+      "bytes": 1637,
+      "sha256": "abb3922f694d441aa1c0e6583bf955c4716f112eaa83d28a6df3bc127369257e"
     },
     {
       "path": "REPRODUCIBILITY.md",
@@ -374,8 +379,8 @@
     },
     {
       "path": "reproduce.py",
-      "bytes": 8044,
-      "sha256": "05469cd6a99c475fd810142ba7c220e368aa99272dd54591508747daf0ed70a2"
+      "bytes": 8077,
+      "sha256": "c6718f88c11ae83708c9bc74e7006c97314a38b26bd36dc36305bcd41d6be937"
     },
     {
       "path": "requirements-pdf.txt",
